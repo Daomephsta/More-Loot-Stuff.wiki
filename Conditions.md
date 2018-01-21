@@ -11,7 +11,7 @@ To determine what information is available in a given situation, see [[Loot Cont
 ***
 
 #### Has Game Stage  
-**Name:** `morelootstuff:has_stage`
+**Name:** `morelootstuff:has_stage`  
 **Requires the [Game Stages API](https://minecraft.curseforge.com/projects/game-stages)**  
 **Tags:**  
 * `stage` - A stage name
@@ -24,7 +24,7 @@ To determine what information is available in a given situation, see [[Loot Cont
 ***
 
 #### Has Any Of Game Stages  
-**Name:** `morelootstuff:has_any_of_stages`
+**Name:** `morelootstuff:has_any_of_stages`  
 **Requires the [Game Stages API](https://minecraft.curseforge.com/projects/game-stages)**  
 **Tags:**  
 * `stages` - An array of stage names
@@ -37,7 +37,7 @@ To determine what information is available in a given situation, see [[Loot Cont
 ***
 
 #### Has All Game Stages  
-**Name:** `morelootstuff:has_all_stages`
+**Name:** `morelootstuff:has_all_stages`  
 **Requires the [Game Stages API](https://minecraft.curseforge.com/projects/game-stages)**  
 **Tags:**  
 * `stages` - An array of stage names
