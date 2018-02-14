@@ -8,5 +8,5 @@ When they generate loot, conditions, functions & loot entries are provided with 
 | Fishing |&#10003;|&#10003; - the fishing hook|&#10003;|&#10007;|
 | Advancement Loot Rewards |&#10003;|&#10003; - the player|&#10003;|&#10007;|
 
-<sup>1</sup> If loot generation is triggered by a player. This type of loot generation can be triggered by hoppers/pipes inserting or extracting objects, in that case this information is not available.  
+<sup>1</sup> If loot generation is triggered by a player. This type of loot generation can be triggered by hoppers/pipes inserting or extracting objects, or by anything breaking the loot container, in those cases this information is not available.  
 <sup>2</sup> If the entity was hit by a player within the last 60 ticks.
