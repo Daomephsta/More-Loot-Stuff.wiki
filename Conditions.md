@@ -16,9 +16,9 @@ To determine what information is available in a given situation, see [[Loot Cont
 * `minX` - minimum X coordinate of the bounding box. Defaults to -30,000,000.
 * `minY` - minimum Y coordinate of the bounding box. Defaults to 0.
 * `minZ` - minimum Z coordinate of the bounding box. Defaults to -30,000,000.
-* `maxX` - minimum X coordinate of the bounding box. Defaults to 30,000,000.
-* `maxY` - minimum Y coordinate of the bounding box. Defaults to 255.
-* `maxZ` - minimum Z coordinate of the bounding box. Defaults to 30,000,000.
+* `maxX` - maximum X coordinate of the bounding box. Defaults to 30,000,000.
+* `maxY` - maximum Y coordinate of the bounding box. Defaults to 255.
+* `maxZ` - maximum Z coordinate of the bounding box. Defaults to 30,000,000.
 
 **Description:**
 Returns true if the position of the looted object is within the specified bounds. The range check is inclusive for both minimum & maximum. If the looted entity is available, its position is used as the position of the looted object. If the looted entity is **not** available but the player is, the player's position is used instead. In the event that neither is available the condition silently returns false.
