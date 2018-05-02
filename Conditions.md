@@ -37,6 +37,20 @@ To determine what information is available in a given situation, see [[Loot Cont
 **Description:**  
 Returns true if the looted object is in the specified dimension. If the looted entity is available, its dimension is used as the dimension of the looted object. If the looted entity is **not** available but the player is, the player's dimension is used instead. In the event that neither is available the condition silently returns false.
 
+To determine what information is available in a given situation, see [[Loot Contexts]].***
+
+***
+
+#### Killed by Real Player
+**Name:** `morelootstuff:killed_by_real_player`  
+**Tags:**  
+* `inverse` - If true, the condition's behaviour is inverted. Defaults to false.
+
+**Description:**  
+If not inverted, returns true if the looted mob was killed by a player that is not a fake player.  
+If inverted, returns true if the looted mob was killed by a fake player.
+If the killing player is not available the condition silently returns false. 
+
 To determine what information is available in a given situation, see [[Loot Contexts]].
 
 ***
