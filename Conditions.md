@@ -1,12 +1,32 @@
 #### In Biome
 **Name:** `morelootstuff:in_biome`  
 **Tags:**
-* `biomes` - An array of biome registry ids as strings.
+* `biomes` - An array of [[biome registry ids|Finding Registry IDs]] as strings.
+* `target` - Which entity is used as the position reference. If the entity is [[unavailable|Loot Contexts]] the condition will return false.  
+One of:
+    * `"looted_entity"` - See [[Loot Contexts]]
+    * `"player"` - The player that killed the entity, gained the advancement, used the fishing rod, or opened the chest
+    * `"killer"` - The killing entity
+    * `"old_behaviour"` - Default value. Targets the looted entity if available, otherwise targets the player.
 
 **Description:**  
-Returns true if the position of the looted object is in one of the specified biomes. If the looted entity is available, its position is used as the position of the looted object. If the looted entity is **not** available but the player is, the player's position is used instead. In the event that neither is available the condition silently returns false.
+Returns true if the position of the reference is in one of the specified biomes.
 
-To determine what information is available in a given situation, see [[Loot Contexts]]. To learn how to get biome registry ids, see [[Finding Registry IDs]].
+***
+
+#### In Biome Type
+**Name:** `morelootstuff:in_biome_of_type`  
+**Tags:**
+* `types` - An array of [[biome type ids|Finding Registry IDs]] as strings.
+* `target` - Which entity is used as the position reference. If the entity is [[unavailable|Loot Contexts]] the condition will return false.  
+One of:
+    * `"looted_entity"` - See [[Loot Contexts]]
+    * `"player"` - The player that killed the entity, gained the advancement, used the fishing rod, or opened the chest
+    * `"killer"` - The killing entity
+    * `"old_behaviour"` - Default value. Targets the looted entity if available, otherwise targets the player.
+
+**Description:**  
+Returns true if the position of the reference is in a biome matching at least one of the specified types. 
 
 ***
 
@@ -19,13 +39,17 @@ To determine what information is available in a given situation, see [[Loot Cont
 * `maxX` - maximum X coordinate of the bounding box. Defaults to 30,000,000.
 * `maxY` - maximum Y coordinate of the bounding box. Defaults to 255.
 * `maxZ` - maximum Z coordinate of the bounding box. Defaults to 30,000,000.
+* `target` - Which entity is used as the position reference. If the entity is [[unavailable|Loot Contexts]] the condition will return false.  
+One of:
+    * `"looted_entity"` - See [[Loot Contexts]]
+    * `"player"` - The player that killed the entity, gained the advancement, used the fishing rod, or opened the chest
+    * `"killer"` - The killing entity
+    * `"old_behaviour"` - Default value. Targets the looted entity if available, otherwise targets the player.
 
 **Description:**  
-Returns true if the position of the looted object is within the specified bounds. The range check is inclusive for both minimum & maximum. If the looted entity is available, its position is used as the position of the looted object. If the looted entity is **not** available but the player is, the player's position is used instead. In the event that neither is available the condition silently returns false.
+Returns true if the position of the reference is within the specified bounds. The range check is inclusive for both minimum & maximum. 
 
 You do not have to specify the values of every tag of this condition. If a tag's value is not specified, a default value is used. This allows you to for example, only specify maxY, which would make the condition only return true if the looted object is below the specified y coordinate.
-
-To determine what information is available in a given situation, see [[Loot Contexts]].
 
 ***
 
@@ -33,11 +57,15 @@ To determine what information is available in a given situation, see [[Loot Cont
 **Name:** `morelootstuff:in_dimension`  
 **Tags:**  
 * `dimID` - The integer ID of the dimension to check for.
+* `target` - Which entity is used as the dimension reference. If the entity is [[unavailable|Loot Contexts]] the condition will return false.  
+One of:
+    * `"looted_entity"` - See [[Loot Contexts]]
+    * `"player"` - The player that killed the entity, gained the advancement, used the fishing rod, or opened the chest
+    * `"killer"` - The killing entity
+    * `"old_behaviour"` - Default value. Targets the looted entity if available, otherwise targets the player.
 
 **Description:**  
-Returns true if the looted object is in the specified dimension. If the looted entity is available, its dimension is used as the dimension of the looted object. If the looted entity is **not** available but the player is, the player's dimension is used instead. In the event that neither is available the condition silently returns false.
-
-To determine what information is available in a given situation, see [[Loot Contexts]].***
+Returns true if the reference is in the specified dimension. 
 
 ***
 
